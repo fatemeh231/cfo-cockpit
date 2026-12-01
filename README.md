@@ -175,7 +175,7 @@ This project is licensed under the **MIT License** – see the [LICENSE](LICENSE
 
 ## 🤝 Connect with Me
 
-I'm a **Data Engineer & Web Scraping Specialist** focused on building end-to-end data pipelines and interactive dashboards.
+I'm a Quantitative Researcher and Financial Engineering candidate focused on building end-to-end financial data pipelines, time-series forecasting, and algorithmic trading systems
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Seyedeh%20Fatemeh%20Hosseininasab-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/seyedeh-fatemeh-hosseininasab-7320bb322/)
 [![GitHub](https://img.shields.io/badge/GitHub-fatemeh231-black?style=for-the-badge&logo=github)](https://github.com/fatemeh231)
@@ -186,7 +186,7 @@ I'm a **Data Engineer & Web Scraping Specialist** focused on building end-to-end
 ## 📝 Author
 
 **Seyedeh Fatemeh Hosseininasab**  
-*Data Engineer | Web Scraping Specialist | NLP Enthusiast*
+*I'm a Quantitative Researcher and Financial Engineering candidate focused on building end-to-end financial data pipelines, time-series forecasting, and algorithmic trading systems*
 
 Built with ❤️ as a complete financial forecasting and brand intelligence project.
 
