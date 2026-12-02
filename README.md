@@ -147,8 +147,7 @@ I am a builder who bridges the gap between advanced Machine Learning,︅ Data En
 
 - 🔗 **GitHub**: [github.com/fatemeh231](https://github.com/fatemeh231)
 - 💼 **LinkedIn**: [linkedin.com/in/fatemeh-hosseininasab](https://linkedin.com/in/fatemeh-hosseininasab)
-- 📄 **Research**: SSRN Author *(Link to pending paper)*
-
+- 
 > *"Data is the new oil. I'm here to refine it into actionable financial alpha."* 🔥
 
 ---
